@@ -55,5 +55,13 @@
         "cover": "Issue7.png",
         "description": "Fiction • Discovery",
         "series": null
+    },
+     {
+        "number": 8,
+        "title": "Evely Meeting",
+        "file": "issue8.html",
+        "cover": "Issue8.png",
+        "description": "Fiction • Christmas",
+        "series": null
     }
 ]
